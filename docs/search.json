@@ -1,0 +1,520 @@
+[
+  {
+    "objectID": "news/index.html",
+    "href": "news/index.html",
+    "title": "News & Research Highlights",
+    "section": "",
+    "text": "Explore recent research developments, scientific publications, media coverage, conference presentations, open science contributions, and professional accomplishments."
+  },
+  {
+    "objectID": "news/index.html#featured-research-in-the-media",
+    "href": "news/index.html#featured-research-in-the-media",
+    "title": "News & Research Highlights",
+    "section": "Featured research in the media",
+    "text": "Featured research in the media\n\n\nMarch 25, 2026 · Media coverage\n\nASU–SRP snow surveys reveal rapid snowpack loss in Arizona\nASU News / Newswise\nOur collaborative ASU–SRP research combines airborne snow surveys, satellite observations and computational modeling to improve understanding of snowpack dynamics and water availability in Arizona’s mountain watersheds.\nRead more"
+  },
+  {
+    "objectID": "news/index.html#section",
+    "href": "news/index.html#section",
+    "title": "News & Research Highlights",
+    "section": "2026",
+    "text": "2026\n\n\nJanuary 28–29, 2026 · Conference\n\nApplication of CubeSat observations in distributed hydrologic modeling\nSnow Water Supply Forecast Technical Forum\nOur research team presented applications of CubeSat observations for distributed hydrological modeling, snowpack monitoring and water supply forecasting.\nRead more\n\n\n\nJanuary 26–27, 2026 · Conference\n\nImproving hydrological forecasts with gridded snowpack data\nColorado River Climate and Hydrology Work Group\nCollaborative research on improving hydrological forecasts through the integration of spatially distributed snowpack datasets.\nRead more\n\n\n\n2026 · Award and recognition\n\nPresident’s Award for Sustainability\nArizona State University\nRecognized for contributions to the Arizona Water Innovation Initiative and collaborative water sustainability research.\n\n\n\n2026 · Award and recognition\n\nCrescordia Award for Ensuring Water for the Future of Arizona\nArizona Forward Environmental Excellence Awards\nRecognition of collaborative efforts supporting water sustainability and the future of Arizona’s water resources."
+  },
+  {
+    "objectID": "news/index.html#section-1",
+    "href": "news/index.html#section-1",
+    "title": "News & Research Highlights",
+    "section": "2025",
+    "text": "2025\n\n\nDecember 15–19, 2025 · Conference\n\nSeasonal water supply forecasting in contrasting snowpack environments\nAGU Fall Meeting 2025\nPresented research comparing seasonal water supply forecasting performance in watersheds with seasonal and ephemeral snowpacks at the AGU Fall Meeting.\nRead more\n\n\n\nOctober 1, 2025 · Research presentation\n\nIntegrated hydrological modeling for water sustainability and forest health\nASU Flow 2025\nPresented collaborative research on high-resolution integrated hydrological modeling to support forest health and water sustainability in northern Arizona.\nRead more\n\n\n\nMarch 13, 2025 · Open science\n\nHigh-resolution forest snow modeling datasets released on HydroShare\nHydroShare\nReleased datasets and computational resources supporting high-resolution snow modeling and statistical emulation across forested landscapes.\nRead more\n\n\n\n2025 · Publication\n\nForest patch geometry regulates forest thinning impacts on snowpack\nEcohydrology\nOur study investigates how forest patch geometry and climatic conditions influence the effects of forest thinning on snow accumulation.\nRead more\n\n\n\n2025 · Publication\n\nStatistical emulation of high-resolution mechanistic snow modeling\nJournal of Hydrology\nOur collaborative study develops computationally efficient statistical approaches for evaluating forest management impacts on snowpack.\nRead more"
+  },
+  {
+    "objectID": "news/index.html#section-2",
+    "href": "news/index.html#section-2",
+    "title": "News & Research Highlights",
+    "section": "2024",
+    "text": "2024\n\n\nDecember 9–13, 2024 · Conference\n\nUpscaling highly resolved snowpack and snowmelt maps\nAGU Fall Meeting 2024\nPresented approaches for upscaling fine-resolution snowpack and snowmelt maps across forests with contrasting climate and management conditions.\nRead more\n\n\n\n2024 · Publication\n\nHow three-dimensional forest structure regulates snowmelt\nFrontiers in Water\nPublished research examining how three-dimensional forest structure influences the magnitude and timing of snowmelt across climatic gradients.\nRead more"
+  },
+  {
+    "objectID": "news/index.html#section-3",
+    "href": "news/index.html#section-3",
+    "title": "News & Research Highlights",
+    "section": "2023",
+    "text": "2023\n\n\n2023 · Publication\n\nForest density, snowpack stability and root-zone water stress\nJournal of Hydrology\nPublished research on the influence of forest density and snowpack persistence on root-zone water stress and subsurface percolation.\nRead more"
+  },
+  {
+    "objectID": "news/index.html#section-4",
+    "href": "news/index.html#section-4",
+    "title": "News & Research Highlights",
+    "section": "2022",
+    "text": "2022\n\n\n2022 · Publication\n\nSnowtography reveals forest cover impacts on water availability\nEcohydrology\nPublished research using snowtography observations to quantify forest cover effects on water inputs to soils in Arizona’s mountain forests.\nRead more"
+  },
+  {
+    "objectID": "news/index.html#additional-research-information",
+    "href": "news/index.html#additional-research-information",
+    "title": "News & Research Highlights",
+    "section": "Additional research information",
+    "text": "Additional research information\nResearch projects · Publications · Software and data\nArchive of scientific presentations"
+  },
+  {
+    "objectID": "projects/snowpalm-tribs/index.html",
+    "href": "projects/snowpalm-tribs/index.html",
+    "title": "Forest Structure, Snowpack and Streamflow",
+    "section": "",
+    "text": "How do canopy structure and warm and cool forest edges influence snow accumulation, melt and downstream water delivery?"
+  },
+  {
+    "objectID": "projects/snowpalm-tribs/index.html#scientific-question",
+    "href": "projects/snowpalm-tribs/index.html#scientific-question",
+    "title": "Forest Structure, Snowpack and Streamflow",
+    "section": "",
+    "text": "How do canopy structure and warm and cool forest edges influence snow accumulation, melt and downstream water delivery?"
+  },
+  {
+    "objectID": "projects/snowpalm-tribs/index.html#approach",
+    "href": "projects/snowpalm-tribs/index.html#approach",
+    "title": "Forest Structure, Snowpack and Streamflow",
+    "section": "Approach",
+    "text": "Approach\nThe research integrates SnowPALM, tRIBS, LiDAR-derived terrain and vegetation information, and hydrometeorological observations."
+  },
+  {
+    "objectID": "projects/snowpalm-tribs/index.html#study-design",
+    "href": "projects/snowpalm-tribs/index.html#study-design",
+    "title": "Forest Structure, Snowpack and Streamflow",
+    "section": "Study design",
+    "text": "Study design\n\n\n\nCharacteristic\nDescription\n\n\n\n\nWatersheds\nBaker Butte and Middle Sycamore\n\n\nSnow modeling resolution\n1 m\n\n\nSimulation period\nWY2016–WY2025\n\n\nTemporal resolution\nHourly"
+  },
+  {
+    "objectID": "projects/snowpalm-tribs/index.html#research-objectives",
+    "href": "projects/snowpalm-tribs/index.html#research-objectives",
+    "title": "Forest Structure, Snowpack and Streamflow",
+    "section": "Research objectives",
+    "text": "Research objectives\n\nQuantify canopy-mediated snow processes.\nEvaluate spatial differences in surface water input.\nInvestigate watershed-scale streamflow responses."
+  },
+  {
+    "objectID": "projects/hydrologic-forecasting/index.html",
+    "href": "projects/hydrologic-forecasting/index.html",
+    "title": "Ensemble Hydrologic Forecasting",
+    "section": "",
+    "text": "Investigate how ensemble meteorological forecasts, bias correction and process-based watershed models can support streamflow prediction."
+  },
+  {
+    "objectID": "projects/hydrologic-forecasting/index.html#research-direction",
+    "href": "projects/hydrologic-forecasting/index.html#research-direction",
+    "title": "Ensemble Hydrologic Forecasting",
+    "section": "",
+    "text": "Investigate how ensemble meteorological forecasts, bias correction and process-based watershed models can support streamflow prediction."
+  },
+  {
+    "objectID": "projects/hydrologic-forecasting/index.html#planned-evaluation",
+    "href": "projects/hydrologic-forecasting/index.html#planned-evaluation",
+    "title": "Ensemble Hydrologic Forecasting",
+    "section": "Planned evaluation",
+    "text": "Planned evaluation\nAssess retrospective meteorological and hydrologic performance and characterize predictive uncertainty."
+  },
+  {
+    "objectID": "projects/bayesian-calibration/index.html",
+    "href": "projects/bayesian-calibration/index.html",
+    "title": "Bayesian Calibration of Hydrologic Models",
+    "section": "",
+    "text": "Distributed hydrologic models require efficient strategies for exploring interacting parameters and competing performance objectives."
+  },
+  {
+    "objectID": "projects/bayesian-calibration/index.html#motivation",
+    "href": "projects/bayesian-calibration/index.html#motivation",
+    "title": "Bayesian Calibration of Hydrologic Models",
+    "section": "",
+    "text": "Distributed hydrologic models require efficient strategies for exploring interacting parameters and competing performance objectives."
+  },
+  {
+    "objectID": "projects/bayesian-calibration/index.html#methods",
+    "href": "projects/bayesian-calibration/index.html#methods",
+    "title": "Bayesian Calibration of Hydrologic Models",
+    "section": "Methods",
+    "text": "Methods\n\nLatin hypercube sampling\nGaussian process surrogate modeling\nBayesian optimization and expected hypervolume improvement\nPareto analysis and behavioral parameter identification"
+  },
+  {
+    "objectID": "projects/bayesian-calibration/index.html#research-software",
+    "href": "projects/bayesian-calibration/index.html#research-software",
+    "title": "Bayesian Calibration of Hydrologic Models",
+    "section": "Research software",
+    "text": "Research software\nThis workflow is under development. Public code will be linked when approved for release."
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Download full CV (PDF)"
+  },
+  {
+    "objectID": "cv.html#current-appointment",
+    "href": "cv.html#current-appointment",
+    "title": "Curriculum Vitae",
+    "section": "Current appointment",
+    "text": "Current appointment\nAssistant Research Professor\nCenter for Hydrologic Innovations\nArizona State University"
+  },
+  {
+    "objectID": "cv.html#research-interests",
+    "href": "cv.html#research-interests",
+    "title": "Curriculum Vitae",
+    "section": "Research interests",
+    "text": "Research interests\n\nForest Ecohydrology\nComputational Hydrology\nEnvironmental Remote Sensing\nHydrologic Forecasting"
+  },
+  {
+    "objectID": "cv.html#academic-work",
+    "href": "cv.html#academic-work",
+    "title": "Curriculum Vitae",
+    "section": "Academic work",
+    "text": "Academic work\nResearch · Publications · Teaching and mentoring"
+  },
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "My teaching approach emphasizes conceptual understanding, quantitative reasoning, experiential learning and the connection between theory and real-world environmental challenges."
+  },
+  {
+    "objectID": "teaching.html#teaching-philosophy",
+    "href": "teaching.html#teaching-philosophy",
+    "title": "Teaching",
+    "section": "",
+    "text": "My teaching approach emphasizes conceptual understanding, quantitative reasoning, experiential learning and the connection between theory and real-world environmental challenges."
+  },
+  {
+    "objectID": "teaching.html#teaching-interests",
+    "href": "teaching.html#teaching-interests",
+    "title": "Teaching",
+    "section": "Teaching interests",
+    "text": "Teaching interests\nThe following are courses I am interested in teaching or developing, rather than a record of courses already taught.\n\nUndergraduate\n\nIntroduction to Hydrology\nPhysical Hydrology\nWatershed Science\nEnvironmental Data Science\nGIS for Environmental Science\n\n\n\nGraduate\n\nAdvanced Watershed Hydrology\nComputational Hydrology\nEcohydrology\nBayesian Environmental Model Calibration\nHydrologic Forecasting\n\n\nComputational teaching resources"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "My research contributions span hydrology, ecohydrology, forest-snow-water interactions, critical zone science, environmental tracers, remote sensing, and computational watershed science."
+  },
+  {
+    "objectID": "publications.html#section",
+    "href": "publications.html#section",
+    "title": "Publications",
+    "section": "2025",
+    "text": "2025\n\nForest patch geometry and climate regulates the impact of forest thinning on snowpack in the Southwestern US\nBroxton, P. D., Biederman, J. A., Dwivedi, R., van Leeuwen, W. J. D., Sankey, T. T., Woolley, T., and Svoma, B. (2025).\nEcohydrology\nView article\n\n\nStatistical emulation of hyper-resolution mechanistic snow modeling assesses forest management and the importance of tree arrangement\nBiederman, J. A., Dwivedi, R., Broxton, P. D., Woolley, T., Leonard, J. M., Svoma, B. M., and Robles, M. D. (2025).\nJournal of Hydrology\nView article"
+  },
+  {
+    "objectID": "publications.html#section-1",
+    "href": "publications.html#section-1",
+    "title": "Publications",
+    "section": "2024",
+    "text": "2024\n\nHow three-dimensional forest structure regulates the amount and timing of snowmelt across a climatic gradient of snow persistence\nDwivedi, R., Biederman, J., Broxton, P., Pearl, J. K., Lee, K., Svoma, B. M., van Leeuwen, W. J. D., and Robles, M. (2024).\nFrontiers in Water\nView article"
+  },
+  {
+    "objectID": "publications.html#section-2",
+    "href": "publications.html#section-2",
+    "title": "Publications",
+    "section": "2023",
+    "text": "2023\n\nForest density and snowpack stability regulate root zone water stress and percolation differently at two sites with contrasting ephemeral vs. stable seasonal snowpacks\nDwivedi, R., Biederman, J. A., Broxton, P. D., Lee, K., van Leeuwen, W. J. D., and Pearl, J. K. (2023).\nJournal of Hydrology\nView article"
+  },
+  {
+    "objectID": "publications.html#section-3",
+    "href": "publications.html#section-3",
+    "title": "Publications",
+    "section": "2022",
+    "text": "2022\n\nSnowtography quantifies effects of forest cover on net water input to soil at sites with ephemeral or stable seasonal snowpack in Arizona, USA\nDwivedi, R., Biederman, J. A., Broxton, P. D., Lee, K., and van Leeuwen, W. J. D. (2022).\nEcohydrology\nView article\n\n\nTandem use of multiple tracers and metrics to identify dynamic and slow hydrological flowpaths\nDwivedi, R., Eastoe, C., Knowles, J., McIntosh, J., Meixner, T., Ferre, P. A., Minor, R., Barron-Gafford, G. A., Abramson, N., Stanley, M., and Chorover, J. (2022).\nFrontiers in Water\nView article\n\n\nWinter runoff events pose an unquantified continental-scale risk of high wintertime nutrient export\nSeybold, E. C., Dwivedi, R., Musselman, K. N., Kincaid, D. W., Schroth, A. W., Perdrial, J. N., Classen, A. T., and Adair, E. (2022).\nEnvironmental Research Letters\nView article"
+  },
+  {
+    "objectID": "publications.html#section-4",
+    "href": "publications.html#section-4",
+    "title": "Publications",
+    "section": "2021",
+    "text": "2021\n\nAn improved practical approach for estimating catchment-scale response functions through wavelet analysis\nDwivedi, R., Eastoe, C., Knowles, J. F., Hamann, L., Meixner, T., Ferre, P. A., Castro, C., Wright, W. E., Niu, G.-Y., Minor, R., Barron-Gafford, G. A., Abramson, N., Mitra, B., Papuga, S. A., Stanley, M., and Chorover, J. (2021).\nHydrological Processes\nView article"
+  },
+  {
+    "objectID": "publications.html#section-5",
+    "href": "publications.html#section-5",
+    "title": "Publications",
+    "section": "2020",
+    "text": "2020\n\nUbiquitous fractal scaling and filtering behavior of hydrologic fluxes and storages from a mountain headwater catchment\nDwivedi, R., Knowles, J. F., Eastoe, C., Minor, R., Abramson, N., Mitra, B., Wright, W. E., McIntosh, J., Meixner, T., Ferre, P. A., Castro, C., Niu, G.-Y., Barron-Gafford, G. A., Stanley, M., and Chorover, J. (2020).\nWater\nView article"
+  },
+  {
+    "objectID": "publications.html#section-6",
+    "href": "publications.html#section-6",
+    "title": "Publications",
+    "section": "2019",
+    "text": "2019\n\nHydrologic functioning of the deep Critical Zone and contributions to streamflow in a high elevation catchment: testing of multiple conceptual models\nDwivedi, R., Meixner, T., McIntosh, J., Ferre, P. A., Eastoe, C. J., Niu, G.-Y., Minor, R. L., Barron-Gafford, G., and Chorover, J. (2019).\nHydrological Processes\nView article\n\n\nVegetation source water identification using isotopic and hydrometric observations from a subhumid mountain catchment\nDwivedi, R., Eastoe, C., Knowles, J. F., Wright, W. E., Hamann, L., Minor, R., Mitra, B., Meixner, T., McIntosh, J., Ferre, P. A., Castro, C., Niu, G.-Y., Barron-Gafford, G. A., Abramson, N., Papuga, S. A., Stanley, M., Hu, J., and Chorover, J. (2019).\nEcohydrology\nView article\n\n\nTwenty-three Unsolved Problems in Hydrology (UPH) – a community perspective\nBlöschl, G., Bierkens, M. F. P., Chambel, A., Cudennec, C., Destouni, G., Fiori, A., et al., including Dwivedi, R. (2019).\nHydrological Sciences Journal\nView article"
+  },
+  {
+    "objectID": "publications.html#section-7",
+    "href": "publications.html#section-7",
+    "title": "Publications",
+    "section": "2018",
+    "text": "2018\n\nWhy Do Large-Scale Land Surface Models Produce a Low Ratio of Transpiration to Evapotranspiration?\nChang, L., Dwivedi, R., Niu, G.-Y., Pelletier, J., Rasmussen, C., Durcik, M., Barron-Gafford, G., Meixner, T., and Knowles, J. (2018).\nJournal of Geophysical Research: Atmospheres\nView article"
+  },
+  {
+    "objectID": "publications.html#manuscripts-under-review",
+    "href": "publications.html#manuscripts-under-review",
+    "title": "Publications",
+    "section": "Manuscripts under review",
+    "text": "Manuscripts under review\n\nComparative analysis of seasonal streamflow forecasting performance in watersheds with seasonal vs. ephemeral snowpacks\nDwivedi, R., Broxton, P., Zhang, J., van Leeuwen, W. J., Niu, G.-Y., and Zeng, X.\nJournal of Hydrology — Under review."
+  },
+  {
+    "objectID": "publications.html#additional-information",
+    "href": "publications.html#additional-information",
+    "title": "Publications",
+    "section": "Additional information",
+    "text": "Additional information\nDownload my complete curriculum vitae"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Ravindra Dwivedi, Ph.D.",
+    "section": "",
+    "text": "Professional portrait of Ravindra Dwivedi\n\n\n\n\n\nAssistant Research Professor\n\nCenter for Hydrologic Innovations\nArizona State University\n\nI investigate how climate variability, vegetation dynamics and landscape processes shape water availability and watershed resilience. My research integrates environmental observations, remote sensing, physically based modeling and computational methods to advance predictive watershed science.\n\nGitHub · Download CV · Contact\nExplore my research"
+  },
+  {
+    "objectID": "index.html#research-vision",
+    "href": "index.html#research-vision",
+    "title": "Ravindra Dwivedi, Ph.D.",
+    "section": "Research vision",
+    "text": "Research vision\n\nMy research vision is to develop an integrated understanding of watershed responses to environmental change and translate that knowledge into improved water resources prediction and management."
+  },
+  {
+    "objectID": "index.html#research-areas",
+    "href": "index.html#research-areas",
+    "title": "Ravindra Dwivedi, Ph.D.",
+    "section": "Research areas",
+    "text": "Research areas\n\n\n\nForest Ecohydrology\nUnderstanding how vegetation, snow and soils regulate watershed water partitioning and resilience.\nExplore research\n\n\n\n\nComputational Hydrology\nAdvancing process-based models, Bayesian calibration and uncertainty analysis for predictive watershed science.\nExplore research\n\n\n\n\nEnvironmental Remote Sensing\nIntegrating LiDAR, satellite observations and terrain analysis with hydrologic models.\nExplore research\n\n\n\n\nHydrologic Forecasting\nDeveloping ensemble prediction approaches to support water resources management under environmental change.\nExplore research"
+  },
+  {
+    "objectID": "index.html#featured-work",
+    "href": "index.html#featured-work",
+    "title": "Ravindra Dwivedi, Ph.D.",
+    "section": "Featured work",
+    "text": "Featured work\nExplore research projects, publications, and research software."
+  },
+  {
+    "objectID": "index.html#updates",
+    "href": "index.html#updates",
+    "title": "Ravindra Dwivedi, Ph.D.",
+    "section": "Updates",
+    "text": "Updates\nResearch news"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "My research connects hydrologic processes, environmental observations and computational prediction across spatial and temporal scales."
+  },
+  {
+    "objectID": "research.html#forest-ecohydrology",
+    "href": "research.html#forest-ecohydrology",
+    "title": "Research",
+    "section": "Forest Ecohydrology",
+    "text": "Forest Ecohydrology\nUnderstanding how vegetation, snow and soils regulate watershed water partitioning and resilience.\nScientific question: How do forest structure and disturbance alter snow storage, flowpaths and downstream water availability?"
+  },
+  {
+    "objectID": "research.html#computational-hydrology",
+    "href": "research.html#computational-hydrology",
+    "title": "Research",
+    "section": "Computational Hydrology",
+    "text": "Computational Hydrology\nAdvancing process-based models, Bayesian calibration and uncertainty analysis for predictive watershed science.\nScientific question: How can physically based models and efficient inference improve predictions across scales?"
+  },
+  {
+    "objectID": "research.html#environmental-remote-sensing",
+    "href": "research.html#environmental-remote-sensing",
+    "title": "Research",
+    "section": "Environmental Remote Sensing",
+    "text": "Environmental Remote Sensing\nIntegrating LiDAR, satellite observations and terrain analysis with hydrologic models.\nScientific question: How can spatial observations constrain hydrologic processes and model uncertainty?"
+  },
+  {
+    "objectID": "research.html#hydrologic-forecasting",
+    "href": "research.html#hydrologic-forecasting",
+    "title": "Research",
+    "section": "Hydrologic Forecasting",
+    "text": "Hydrologic Forecasting\nDeveloping ensemble prediction approaches to support water resources management under environmental change.\nScientific question: How can meteorological ensembles and process-based models improve actionable streamflow predictions?"
+  },
+  {
+    "objectID": "research.html#future-research-directions",
+    "href": "research.html#future-research-directions",
+    "title": "Research",
+    "section": "Future research directions",
+    "text": "Future research directions\n\nMy proposed independent research program will connect process understanding, model innovation and water resources applications.\n\n\nPredictive watershed science\nDevelop integrated frameworks to quantify watershed responses to climate and landscape change.\n\n\nComputational innovation\nCombine process-based modeling, Bayesian inference and high-performance computing to improve prediction and quantify uncertainty.\n\n\nWater security and resilience\nTranslate advances in watershed science into tools for water resources planning and management."
+  },
+  {
+    "objectID": "software.html",
+    "href": "software.html",
+    "title": "Research Software & Data",
+    "section": "",
+    "text": "I develop computational workflows for hydrologic modeling, environmental data analysis and reproducible science.\nVisit my GitHub profile\nGitHub contribution activity"
+  },
+  {
+    "objectID": "software.html#research-software",
+    "href": "software.html#research-software",
+    "title": "Research Software & Data",
+    "section": "Research software",
+    "text": "Research software\n\n\n\ntRIBS Tools\nR workflows for model input preparation, output processing and visualization.\nResearch workflow; public release not yet confirmed.\n\n\n\n\nHydrologic Calibration\nLHS, Bayesian optimization, multi-objective calibration and Pareto analysis.\nResearch workflow; public release not yet confirmed.\n\n\n\n\nSnowPALM–tRIBS Workflows\nComputational workflows for coupled snow and distributed watershed modeling.\nResearch workflow; public release not yet confirmed.\n\n\n\n\nHydrologic Forecasting\nPlanned workflows for ensemble forcing and streamflow prediction.\nResearch workflow; public release not yet confirmed."
+  },
+  {
+    "objectID": "software.html#open-source-contributions",
+    "href": "software.html#open-source-contributions",
+    "title": "Research Software & Data",
+    "section": "Open-source contributions",
+    "text": "Open-source contributions"
+  },
+  {
+    "objectID": "software.html#research-data",
+    "href": "software.html#research-data",
+    "title": "Research Software & Data",
+    "section": "Research data",
+    "text": "Research data"
+  },
+  {
+    "objectID": "software.html#reproducibility",
+    "href": "software.html#reproducibility",
+    "title": "Research Software & Data",
+    "section": "Reproducibility",
+    "text": "Reproducibility\nI aim to support transparent methods through documented workflows, version control, reproducible examples and software citation."
+  },
+  {
+    "objectID": "software.html#public-github-repositories",
+    "href": "software.html#public-github-repositories",
+    "title": "Research Software & Data",
+    "section": "Public GitHub repositories",
+    "text": "Public GitHub repositories\nUpdated: 2026-12-17\n\nRD&#95;tRIBS&#95;learning\nThis is my work to learn the latest version of the tRIBS code.\nLanguage: Jupyter Notebook · Stars: 0\n\n\nRD&#95;v2\nNo description provided.\nLanguage: Not specified · Stars: 0\n\n\nRavindra&#95;Dwivedi&#95;v1\nNo description provided.\nLanguage: Not specified · Stars: 0"
+  },
+  {
+    "objectID": "software.html#recent-public-github-activity",
+    "href": "software.html#recent-public-github-activity",
+    "title": "Research Software & Data",
+    "section": "Recent public GitHub activity",
+    "text": "Recent public GitHub activity\nSelected recent public events; not a complete contribution history.\nView GitHub profile and contribution history"
+  },
+  {
+    "objectID": "mentoring.html",
+    "href": "mentoring.html",
+    "title": "Mentoring & Student Research",
+    "section": "",
+    "text": "I am committed to helping students develop the knowledge, technical skills, creativity, and confidence needed to address emerging challenges in hydrology, environmental science, and water resources sustainability."
+  },
+  {
+    "objectID": "mentoring.html#graduate-student-mentoring-and-co-mentoring",
+    "href": "mentoring.html#graduate-student-mentoring-and-co-mentoring",
+    "title": "Mentoring & Student Research",
+    "section": "Graduate Student Mentoring and Co-mentoring",
+    "text": "Graduate Student Mentoring and Co-mentoring\n\n\n\nLF\n\n\nLuke Fredenberg\n\n\nPh.D. Student\n\n\nArizona State University\n\n\nMentoring / Co-mentoring"
+  },
+  {
+    "objectID": "mentoring.html#student-internships",
+    "href": "mentoring.html#student-internships",
+    "title": "Mentoring & Student Research",
+    "section": "Student Internships",
+    "text": "Student Internships\n\n\n\nAP\n\n\nAndrew Pfaff\n\n\nEnvironmental Engineering Intern\n\n\nArizona State University\n\n\nInternship Mentoring"
+  },
+  {
+    "objectID": "mentoring.html#my-mentoring-philosophy",
+    "href": "mentoring.html#my-mentoring-philosophy",
+    "title": "Mentoring & Student Research",
+    "section": "My mentoring philosophy",
+    "text": "My mentoring philosophy\nI strive to create an inclusive, collaborative, and supportive research environment that enables students to develop scientific curiosity, independent thinking, technical expertise, and confidence in addressing complex environmental challenges.\nMy approach integrates field observations, environmental data analysis, process-based modeling, and reproducible computational science while supporting individual academic and professional goals.\n\n\nIndependent thinking\nEncouraging scientific curiosity, critical thinking, creative problem-solving, and intellectual independence.\n\n\nTechnical development\nDeveloping skills in field methods, hydrological modeling, data science, programming, and reproducible research.\n\n\nCollaborative research\nPromoting inclusive research environments, interdisciplinary collaboration, constructive feedback, and knowledge sharing.\n\n\nProfessional growth\nSupporting scientific writing, conference presentations, research publications, and individual career development."
+  },
+  {
+    "objectID": "mentoring.html#forest-hydrology-reading-group",
+    "href": "mentoring.html#forest-hydrology-reading-group",
+    "title": "Mentoring & Student Research",
+    "section": "Forest Hydrology Reading Group",
+    "text": "Forest Hydrology Reading Group\n\nI initiated the Forest Hydrology Reading Group at the Center for Hydrologic Innovations at Arizona State University to support student learning and promote interdisciplinary collaboration.\n\nTopics of interest\n\nForest-snow-water interactions\nSnow accumulation and snowmelt processes\nForest structure and watershed water balance\nSoil moisture and groundwater recharge\nDistributed hydrological modeling\nRemote sensing of mountain environments\nClimate variability and water resources sustainability\n\n\n\nEducational objectives\n\nDevelop critical scientific reading skills.\nIdentify emerging scientific questions.\nEncourage interdisciplinary discussions.\nSupport student research development."
+  },
+  {
+    "objectID": "mentoring.html#previous-student-mentoring-experience",
+    "href": "mentoring.html#previous-student-mentoring-experience",
+    "title": "Mentoring & Student Research",
+    "section": "Previous student mentoring experience",
+    "text": "Previous student mentoring experience\n\nUniversity of Vermont (2019–2020)\nDuring my postdoctoral appointment at the University of Vermont, I participated in student mentoring and educational outreach through the Vermont EPSCoR Basin Resilience to Extreme Events project.\nMy mentoring activities included engagement with:\n\nGraduate students\nUndergraduate students\nHigh-school students\n\nThese activities supported student learning and engagement in environmental science, interdisciplinary research, and water resources science."
+  },
+  {
+    "objectID": "mentoring.html#student-research-interests-and-opportunities",
+    "href": "mentoring.html#student-research-interests-and-opportunities",
+    "title": "Mentoring & Student Research",
+    "section": "Student research interests and opportunities",
+    "text": "Student research interests and opportunities\nI welcome inquiries from motivated students interested in hydrology, ecohydrology, water resources science, environmental modeling, and computational science.\nPotential research directions include:\n\nForest-snow-water interactions\nInvestigating how forest structure, climate, and topography regulate snow accumulation, snowmelt, soil moisture, and downstream water availability.\n\n\nDistributed hydrological modeling\nDeveloping and applying process-based numerical models to understand surface and subsurface hydrological processes across spatial and temporal scales.\n\n\nHydrological data science\nApplying statistical methods, machine learning, Bayesian optimization, and uncertainty quantification to environmental datasets and hydrological models.\n\n\nRemote sensing and geospatial analysis\nIntegrating LiDAR, satellite observations, terrain analysis, and field measurements to characterize hydrological processes.\n\n\nWater supply forecasting\nDeveloping predictive approaches that integrate meteorological forecasts, snowpack observations, and distributed hydrological models.\n\n\nMountain critical zone science\nInvestigating water storage, groundwater recharge, environmental tracers, and hydrological flowpaths in mountainous watersheds."
+  },
+  {
+    "objectID": "mentoring.html#information-for-prospective-students",
+    "href": "mentoring.html#information-for-prospective-students",
+    "title": "Mentoring & Student Research",
+    "section": "Information for prospective students",
+    "text": "Information for prospective students\nStudents interested in discussing potential research collaborations or learning more about these research areas are encouraged to contact me.\nPlease include a brief description of your academic background, research interests, and professional goals.\nResearch opportunities depend on project availability, institutional requirements, and available funding.\nContact me"
+  },
+  {
+    "objectID": "mentoring.html#additional-resources",
+    "href": "mentoring.html#additional-resources",
+    "title": "Mentoring & Student Research",
+    "section": "Additional resources",
+    "text": "Additional resources\nTeaching · Research · Research projects · Computational tutorials · Contact"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Ravindra Dwivedi, Ph.D.\nAssistant Research Professor\nCenter for Hydrologic Innovations\nArizona State University"
+  },
+  {
+    "objectID": "contact.html#professional-profiles",
+    "href": "contact.html#professional-profiles",
+    "title": "Contact",
+    "section": "Professional profiles",
+    "text": "Professional profiles\n\nGitHub\nRavindra.dwivedi@asu.edu"
+  },
+  {
+    "objectID": "contact.html#research-collaboration",
+    "href": "contact.html#research-collaboration",
+    "title": "Contact",
+    "section": "Research collaboration",
+    "text": "Research collaboration\nI welcome opportunities for interdisciplinary collaboration in hydrology, ecohydrology, environmental modeling and computational science."
+  },
+  {
+    "objectID": "projects/forest-ecohydrology/index.html",
+    "href": "projects/forest-ecohydrology/index.html",
+    "title": "Forest Ecohydrology and Watershed Processes",
+    "section": "",
+    "text": "How do forest structure and disturbance alter snow storage, flowpaths and downstream water availability?"
+  },
+  {
+    "objectID": "projects/forest-ecohydrology/index.html#scientific-question",
+    "href": "projects/forest-ecohydrology/index.html#scientific-question",
+    "title": "Forest Ecohydrology and Watershed Processes",
+    "section": "",
+    "text": "How do forest structure and disturbance alter snow storage, flowpaths and downstream water availability?"
+  },
+  {
+    "objectID": "projects/forest-ecohydrology/index.html#research-approach",
+    "href": "projects/forest-ecohydrology/index.html#research-approach",
+    "title": "Forest Ecohydrology and Watershed Processes",
+    "section": "Research approach",
+    "text": "Research approach\nIntegrate observations and hydrologic modeling to investigate vegetation–water interactions, hydrologic flowpaths and watershed responses to environmental change."
+  },
+  {
+    "objectID": "projects/index.html",
+    "href": "projects/index.html",
+    "title": "Research Projects",
+    "section": "",
+    "text": "Selected investigations in mountain hydrology, ecohydrology and computational environmental science.\n\n\n\n\n\n\n\n\n\n\n\n\nBayesian Calibration of Hydrologic Models\n\n\n\nBayesian Optimization\n\nModel Calibration\n\n\n\nEfficient optimization of computationally expensive environmental models.\n\n\n\n\n\n\n\n\n\n\nEnsemble Hydrologic Forecasting\n\n\n\nForecasting\n\nWater Resources\n\n\n\nDeveloping approaches for meteorological ensemble forcing and streamflow prediction.\n\n\n\n\n\n\n\n\n\n\nForest Ecohydrology and Watershed Processes\n\n\n\nEcohydrology\n\nWatershed Science\n\n\n\nInvestigating interactions among vegetation, soils, climate and watershed hydrology.\n\n\n\n\n\n\n\n\n\n\nForest Structure, Snowpack and Streamflow\n\n\n\nSnow Hydrology\n\nEcohydrology\n\nModeling\n\n\n\nCoupled SnowPALM–tRIBS modeling of mountain watersheds in central Arizona.\n\n\n\n\n\nNo matching items\n Back to top"
+  },
+  {
+    "objectID": "tutorials/index.html",
+    "href": "tutorials/index.html",
+    "title": "Hydrology Tutorials",
+    "section": "",
+    "text": "A developing collection of reproducible educational resources for computational hydrology."
+  },
+  {
+    "objectID": "tutorials/index.html#planned-tutorials",
+    "href": "tutorials/index.html#planned-tutorials",
+    "title": "Hydrology Tutorials",
+    "section": "Planned tutorials",
+    "text": "Planned tutorials\n\nWatershed water balance in R\nSNOTEL and streamflow data analysis\nDistributed hydrologic model preparation\nLatin hypercube sampling and Bayesian optimization\nMulti-objective calibration and Pareto analysis\nDEM and LiDAR processing"
+  }
+]

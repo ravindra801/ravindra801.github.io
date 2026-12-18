@@ -1,0 +1,29 @@
+# RStudio files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+# Quarto temporary files
+.quarto/
+# Operating system files
+.DS_Store
+Thumbs.db
+# Credentials and environment variables
+.Renviron
+.env
+.httr-oauth
+# Private research files
+private/
+data/private/
+scripts/private/
+# Large scientific data files
+*.nc
+*.nc4
+*.h5
+*.hdf5
+# Temporary files
+*.tmp
+*.log
+
+/.quarto/
+**/*.quarto_ipynb
